@@ -14,7 +14,7 @@
 | [crm-ai-lead-scoring](https://github.com/Abduaziz2004/crm-ai-lead-scoring) | Tushuntiriladigan AI lead scoring: har bir lidga ball va sabablar — FastAPI, scikit-learn, CSV, Docker, 25 test | Python |
 | [crm-django-rest](https://github.com/Abduaziz2004/crm-django-rest) | CRM REST API: Django 5 + DRF — JWT, rollar va row-level access, bosqichlar tarixi, analitika, PostgreSQL, Docker, Swagger, 98% test qamrovi | Python |
 | [crm-email-automation](https://github.com/Abduaziz2004/crm-email-automation) | CRM marketing avtomatlashtirish: email/SMS drip zanjirlari, HMAC webhook, SQLite navbat, tungi soatlar, obunadan chiqish, dashboard — Node.js | JavaScript |
-| [crm-nextjs-fullstack](https://github.com/Abduaziz2004/crm-nextjs-fullstack) | Full-stack CRM: Next.js 15, Server Actions, Prisma, login va rollar, drag-and-drop voronka, prognoz — Vitest + Playwright E2E, Docker | TypeScript |
+| [crm-nextjs-fullstack](https://github.com/Abduaziz2004/crm-nextjs-fullstack) | Full-stack CRM: Next.js 16, Server Actions, Prisma, login va rollar, drag-and-drop voronka, prognoz — Vitest + Playwright E2E, Docker | TypeScript |
 | [crm-backend-api](https://github.com/Abduaziz2004/crm-backend-api) | CRM REST API: mijozlar, bitimlar, vazifalar, KPI hisobotlar, JWT va rollar (Node.js, Express, SQLite) | JavaScript |
 
 ## O'quv materiallari
@@ -34,7 +34,7 @@
 | [videochat](https://github.com/Abduaziz2004/videochat) | Selektr: 20–30 kishilik video majlis ilovasi, telefon va kompyuter uchun — Flutter, LiveKit (ishlanmoqda) | C++ |
 | [gilam-dokoni](https://github.com/Abduaziz2004/gilam-dokoni)<br>[Jonli ko'rish](https://abduaziz2004.github.io/gilam-dokoni/) | Gilam do'koni uchun vitrina sayt: katalog, narx kalkulyatori, Telegram orqali buyurtma, o'zbekcha va ruscha | JavaScript |
 | [mahalliy-do-konlar](https://github.com/Abduaziz2004/mahalliy-do-konlar) | Mahalliy do'konlar uchun Android ilova asosi: Kotlin (Jetpack Compose) ichiga ulangan Flutter moduli (ishlanmoqda) | Kotlin |
-| [ilon-oyini](https://github.com/Abduaziz2004/ilon-oyini)<br>[Jonli ko'rish](https://abduaziz2004.github.io/ilon-oyini/) | Ilon o'yini: 8 ta daraja, rekordlar, telefon uchun boshqaruv, oflayn rejim (JavaScript, Canvas) | HTML |
+| [ilon-oyini](https://github.com/Abduaziz2004/ilon-oyini)<br>[Jonli ko'rish](https://abduaziz2004.github.io/ilon-oyini/) | Ilon o'yini: 8 ta daraja, rekordlar, telefon uchun boshqaruv, oflayn rejim (JavaScript, Canvas) | JavaScript |
 | [valyuta-kalkulyator](https://github.com/Abduaziz2004/valyuta-kalkulyator)<br>[Jonli ko'rish](https://abduaziz2004.github.io/valyuta-kalkulyator/) | So'm va boshqa valyutalar kalkulyatori | JavaScript |
 | [parol-generator](https://github.com/Abduaziz2004/parol-generator)<br>[Jonli ko'rish](https://abduaziz2004.github.io/parol-generator/) | Kuchli parollar yaratish vositasi | JavaScript |
 | [kunlik-rejalar](https://github.com/Abduaziz2004/kunlik-rejalar)<br>[Jonli ko'rish](https://abduaziz2004.github.io/kunlik-rejalar/) | Brauzerda saqlanadigan vazifalar ro'yxati | JavaScript |
