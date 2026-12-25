@@ -1,0 +1,7 @@
+{
+  "name": "my-contributions",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node yangila.js", "test": "node --test" }
+}

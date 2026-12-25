@@ -1,0 +1,30 @@
+name: Ro'yxatni yangilash
+on:
+  schedule:
+    - cron: '0 3 * * 1' # har dushanba, Toshkent vaqti bilan 08:00
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore: [README.md]
+permissions:
+  contents: write
+concurrency: yangilash
+jobs:
+  yangila:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: npm test
+      - run: npm start
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: O'zgargan bo'lsa saqlash
+        run: |
+          git diff --quiet README.md && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Ro'yxat yangilandi" README.md
+          git push
