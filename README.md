@@ -21,7 +21,7 @@
 
 | Loyiha | Nima qiladi | Til |
 |---|---|---|
-| [video-uchun-skil](https://github.com/Abduaziz2004/video-uchun-skil) | Video tayyorlash qo'llanmasi va Claude uchun skil: ssenariy, kadrlar, kamera, yorug'lik, ovoz, montaj |  |
+| [video-uchun-skil](https://github.com/Abduaziz2004/video-uchun-skil) | Video tayyorlash qo'llanmasi va Claude uchun skil: ssenariy, kadrlar, kamera, yorug'lik, ovoz, montaj | — |
 | [flutter-learning](https://github.com/Abduaziz2004/flutter-learning)<br>[Jonli ko'rish](https://abduaziz2004.github.io/flutter-learning/) | Flutter darslari o'zbek tilida: 12 mavzu, har birining jonli namunasi, izohi va kodi | Dart |
 | [php-asoslari](https://github.com/Abduaziz2004/php-asoslari) | PHP asoslari o'zbek tilida: 15 ta izohli dars, avtomatik tekshiriladigan mashqlar va yakuniy loyiha | PHP |
 | [cpp-hello](https://github.com/Abduaziz2004/cpp-hello) | C++ asoslari o'zbek tilida: 13 ta izohli dars, tekshiriladigan mashqlar va yakuniy loyiha | C++ |
@@ -32,7 +32,7 @@
 | Loyiha | Nima qiladi | Til |
 |---|---|---|
 | [videochat](https://github.com/Abduaziz2004/videochat) | Selektr: 20–30 kishilik video majlis ilovasi, telefon va kompyuter uchun — Flutter, LiveKit (ishlanmoqda) | C++ |
-| [gilam-dokoni](https://github.com/Abduaziz2004/gilam-dokoni)<br>[Jonli ko'rish](https://abduaziz2004.github.io/gilam-dokoni/) | Gilam do'koni uchun vitrina sayt: katalog, narx kalkulyatori, Telegram orqali buyurtma, o'zbekcha va ruscha | JavaScript |
+| [gilam-dokoni](https://github.com/Abduaziz2004/gilam-dokoni)<br>[Jonli ko'rish](https://abduaziz2004.github.io/gilam-dokoni/) | Gilam do'koni uchun namuna vitrina sayt: katalog, narx kalkulyatori, Telegram orqali buyurtma, o'zbekcha va ruscha | JavaScript |
 | [mahalliy-do-konlar](https://github.com/Abduaziz2004/mahalliy-do-konlar) | Mahalliy do'konlar uchun Android ilova asosi: Kotlin (Jetpack Compose) ichiga ulangan Flutter moduli (ishlanmoqda) | Kotlin |
 | [ilon-oyini](https://github.com/Abduaziz2004/ilon-oyini)<br>[Jonli ko'rish](https://abduaziz2004.github.io/ilon-oyini/) | Ilon o'yini: 8 ta daraja, rekordlar, telefon uchun boshqaruv, oflayn rejim (JavaScript, Canvas) | JavaScript |
 | [valyuta-kalkulyator](https://github.com/Abduaziz2004/valyuta-kalkulyator)<br>[Jonli ko'rish](https://abduaziz2004.github.io/valyuta-kalkulyator/) | So'm va boshqa valyutalar kalkulyatori | JavaScript |
