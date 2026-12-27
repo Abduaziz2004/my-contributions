@@ -30,9 +30,9 @@ test('har loyiha bitta guruhda, yangisi tepada', () => {
   assert.ok(!matn.includes('Boshqa loyihalarga'));
 });
 
-test('tavsif jadvalni buzmaydi', () => {
+test('tavsif jadvalni buzmaydi, tili yo\'q bo\'lsa chiziqcha chiqadi', () => {
   const matn = readme({ login: 'Ali', hissalar: [], repolar: [repo({ description: 'a | b\n<img>', language: null })] });
-  assert.ok(matn.includes('| a \\| b &lt;img> |  |'));
+  assert.ok(matn.includes('| a \\| b &lt;img> | — |'));
 });
 
 test('tashqi hissa chiqadi', () => {
