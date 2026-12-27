@@ -42,7 +42,7 @@ export function readme({ login, repolar, hissalar }) {
     for (const r of ichida) {
       qolgan.delete(r);
       const jonli = r.sayt ? `<br>[Jonli ko'rish](${r.sayt})` : '';
-      qatorlar.push(`| [${r.name}](${r.url})${jonli} | ${katak(r.description.replace(/\s*Jonli demo ↓$/, ''))} | ${r.language ?? ''} |`);
+      qatorlar.push(`| [${r.name}](${r.url})${jonli} | ${katak(r.description.replace(/\s*Jonli demo ↓$/, ''))} | ${r.language ?? '—'} |`);
     }
     qatorlar.push('');
   }
