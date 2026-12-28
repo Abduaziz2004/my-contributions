@@ -22,7 +22,7 @@
 | Loyiha | Nima qiladi | Til |
 |---|---|---|
 | [video-uchun-skil](https://github.com/Abduaziz2004/video-uchun-skil) | Video tayyorlash qo'llanmasi va Claude uchun skil: ssenariy, kadrlar, kamera, yorug'lik, ovoz, montaj | — |
-| [flutter-learning](https://github.com/Abduaziz2004/flutter-learning)<br>[Jonli ko'rish](https://abduaziz2004.github.io/flutter-learning/) | Flutter darslari o'zbek tilida: 12 mavzu, har birining jonli namunasi, izohi va kodi | Dart |
+| [flutter-learning](https://github.com/Abduaziz2004/flutter-learning)<br>[Jonli ko'rish](https://abduaziz2004.github.io/flutter-learning/) | Flutter darslari o'zbek tilida: 12 mavzu, har birining jonli namunasi, izohi va kodi | JavaScript |
 | [php-asoslari](https://github.com/Abduaziz2004/php-asoslari) | PHP asoslari o'zbek tilida: 15 ta izohli dars, avtomatik tekshiriladigan mashqlar va yakuniy loyiha | PHP |
 | [cpp-hello](https://github.com/Abduaziz2004/cpp-hello) | C++ asoslari o'zbek tilida: 13 ta izohli dars, tekshiriladigan mashqlar va yakuniy loyiha | C++ |
 | [pandas-kutubxonasi-bilan-ishlash](https://github.com/Abduaziz2004/pandas-kutubxonasi-bilan-ishlash) | Pandas darslari o'zbek tilida: o'qish, tozalash, guruhlash va birlashtirish — bitta savdo jadvali ustida | Python |
