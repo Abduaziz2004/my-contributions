@@ -1,6 +1,6 @@
 # Hissalarim
 
-[Abduaziz2004](https://github.com/Abduaziz2004) ochiq kodda qilgan ishlar: 28 ta loyiha.
+[Abduaziz2004](https://github.com/Abduaziz2004) ochiq kodda qilgan ishlar: 30 ta loyiha.
 
 ## CRM tizimlari
 
@@ -31,6 +31,8 @@
 
 | Loyiha | Nima qiladi | Til |
 |---|---|---|
+| [linuxda-terminal-buyruqlari](https://github.com/Abduaziz2004/linuxda-terminal-buyruqlari)<br>[Jonli ko'rish](https://abduaziz2004.github.io/linuxda-terminal-buyruqlari/) | Linuxda terminal buyruqlari | JavaScript |
+| [moshina-poyga](https://github.com/Abduaziz2004/moshina-poyga) | komputer uchun ixcham o'yin . | C++ |
 | [videochat](https://github.com/Abduaziz2004/videochat) | Selektr: 20–30 kishilik video majlis ilovasi, telefon va kompyuter uchun — Flutter, LiveKit (ishlanmoqda) | C++ |
 | [gilam-dokoni](https://github.com/Abduaziz2004/gilam-dokoni)<br>[Jonli ko'rish](https://abduaziz2004.github.io/gilam-dokoni/) | Gilam do'koni uchun namuna vitrina sayt: katalog, narx kalkulyatori, Telegram orqali buyurtma, o'zbekcha va ruscha | JavaScript |
 | [mahalliy-do-konlar](https://github.com/Abduaziz2004/mahalliy-do-konlar) | Mahalliy do'konlar uchun Android ilova asosi: Kotlin (Jetpack Compose) ichiga ulangan Flutter moduli (ishlanmoqda) | Kotlin |
